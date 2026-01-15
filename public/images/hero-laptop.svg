@@ -1,0 +1,18 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Laptop base -->
+  <rect x="50" y="200" width="300" height="20" rx="4" fill="#4B5563"/>
+  <!-- Laptop screen frame -->
+  <rect x="70" y="40" width="260" height="160" rx="8" fill="#374151"/>
+  <!-- Screen -->
+  <rect x="80" y="50" width="240" height="140" rx="4" fill="url(#screenGradient)"/>
+  <!-- Screen content mockup -->
+  <rect x="100" y="80" width="80" height="60" rx="4" fill="white" fill-opacity="0.3"/>
+  <rect x="190" y="80" width="110" height="60" rx="4" fill="white" fill-opacity="0.2"/>
+  <rect x="100" y="150" width="200" height="8" rx="2" fill="white" fill-opacity="0.2"/>
+  <defs>
+    <linearGradient id="screenGradient" x1="80" y1="50" x2="320" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+</svg>
